@@ -17,7 +17,6 @@ https://datawhalechina.github.io/deepagents-in-action/chapters/ch03-virtual-file
 9. 安全边界：`FilesystemBackend(virtual_mode=True)` 只约束文件工具的路径访问；`LocalShellBackend` 可直接运行宿主机命令，不能仅靠路径配置保证安全。
 10. 权限和自定义后端：`FilesystemPermission` 可以按路径控制允许、拒绝或人工审批；自定义 Backend 则用于实现新的存储和文件操作逻辑，两者职责不同。
 
-
 ## 不同 Backend 的代码示例
 ### StateBackend（临时存储）
 ```python
