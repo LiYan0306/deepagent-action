@@ -1,0 +1,5 @@
+deepagents>=0.7,<0.8
+langchain-openai>=0.3
+python-dotenv>=1.0
+langgraph-checkpoint-sqlite
+requests>=2.32,<3
