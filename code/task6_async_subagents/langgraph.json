@@ -1,0 +1,10 @@
+{
+  "dependencies": ["./"],
+  "graphs": {
+    "supervisor": "./graphs/supervisor.py:graph",
+    "slow_probe": "./graphs/slow_probe.py:graph",
+    "researcher": "./graphs/workers.py:researcher",
+    "reviewer": "./graphs/workers.py:reviewer"
+  },
+  "env": "./.env"
+}

@@ -1,0 +1,7 @@
+# 与第六章当前示例保持同一 Deep Agents 版本；其余由 pip 解析兼容依赖。
+deepagents==0.7.10
+langgraph
+langgraph-sdk
+langgraph-cli[inmem]
+langchain-openai
+python-dotenv
