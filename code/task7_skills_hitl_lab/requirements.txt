@@ -1,0 +1,6 @@
+# 与第 9 章一致的目标接口版本；其他传递依赖由 pip 解析。
+deepagents==0.7.15
+langchain==1.4.3
+langgraph==1.2.13
+langchain-openai
+python-dotenv
